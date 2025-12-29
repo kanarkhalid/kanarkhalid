@@ -24,15 +24,15 @@
 
 ###
 
-<h1 align="center">hey there 👋</h1>
+<h2 align="center">hey there 👋</h2>
 
 ###
 
-<h3 align="left">👩‍💻  About Me</h3>
+<h3 align="center">👩‍💻  About Me</h3>
 
 ###
 
-<p align="left">I'm Khalid Kanar from Morocco.<br><br>- 🔭I’m working as CEO of Arkaz AI, building the next generation of intelligent systems.<br><br>- 📚 I'm currently learning the complexities of Data & Artificial Intelligence Engineering (IDIA).<br><br>- ⚡ In my free time I bridge the gap between theoretical data science and real-world AI applications.</p>
+<p align="center">I'm Khalid Kanar from Morocco.<br><br>🔭I’m working as CEO of Arkaz AI, building the next generation of intelligent systems.<br><br>📚 I'm currently learning the complexities of Data & Artificial Intelligence Engineering (IDIA).<br><br>⚡ In my free time I bridge the gap between theoretical data science and real-world AI applications.</p>
 
 ###
 
@@ -40,7 +40,7 @@
 
 ###
 
-<h3 align="left">🛠 Language and tools :</h3>
+<h3 align="center">🛠 Language and tools :</h3>
 
 ###
 
@@ -78,11 +78,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/apachekafka/231F20" height="40" alt="apachekafka logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
 </div>
 
 ###
 
-<h3 align="left">🔗 Social Media :</h3>
+<h3 align="center">🔗 Social Media :</h3>
 
 ###
 
@@ -100,7 +102,7 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
+<h3 align="center">🔥   My Stats :</h3>
 
 ###
 
