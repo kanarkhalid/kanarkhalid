@@ -2,6 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Khalid%20Kanar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20%26%20AI%20Engineering%20%7C%20Arkaz%20AI%20%7C%20ScientiXX&descAlignY=58&descSize=17" width="100%" alt="Wave Header" />
 </div>
 
+[![kanarkhalid's GitHubCard](https://githubcard.com/kanarkhalid.svg?d=paX8gLG95oLk)](https://githubcard.com/kanarkhalid/card?utm_source=github&utm_medium=readme)
+
+
 <div align="center">
   <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Original Developer Animation" />
   <br />
